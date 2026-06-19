@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request deletion of your Tharwa or TharwaApp account and associated app data.">
+  <title>Tharwa Account Deletion</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --background: #07100d;
+      --surface: #101b17;
+      --border: #32453d;
+      --text: #f1f5f3;
+      --muted: #aebcb6;
+      --gold: #d4af37;
+      --emerald: #35c596;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.65;
+    }
+
+    main {
+      width: min(760px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 56px 0;
+    }
+
+    header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      color: var(--gold);
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 8px 0 10px;
+      font-size: clamp(2rem, 7vw, 3rem);
+      line-height: 1.15;
+    }
+
+    h2 {
+      margin: 30px 0 8px;
+      color: var(--gold);
+      font-size: 1.2rem;
+    }
+
+    p, li { color: var(--muted); }
+    ul { padding-left: 22px; }
+    li + li { margin-top: 5px; }
+
+    .request-box {
+      margin-top: 26px;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--emerald);
+      border-radius: 8px;
+      background: var(--surface);
+    }
+
+    .request-box p { margin: 5px 0; }
+
+    a {
+      color: var(--emerald);
+      font-weight: 650;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      margin-top: 38px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    @media (max-width: 520px) {
+      main { padding: 36px 0; }
+      .request-box { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">Tharwa / TharwaApp</div>
+      <h1>Tharwa Account Deletion</h1>
+      <p>You may request deletion of your Tharwa account and the app data associated with it at any time.</p>
+    </header>
+
+    <section>
+      <h2>How to request deletion</h2>
+      <p>Email our support team from the same email address you use to sign in to TharwaApp. This helps us verify that the request belongs to the account holder.</p>
+      <div class="request-box">
+        <p><strong>Send to:</strong> <a href="mailto:tharwaapp.support@gmail.com?subject=Tharwa%20Account%20Deletion%20Request">tharwaapp.support@gmail.com</a></p>
+        <p><strong>Subject:</strong> Tharwa Account Deletion Request</p>
+      </div>
+      <p>We expect to process verified deletion requests within 30 days.</p>
+    </section>
+
+    <section>
+      <h2>Data that will be deleted</h2>
+      <ul>
+        <li>Your account email and user identifier.</li>
+        <li>Financial records you entered in the app.</li>
+        <li>Expenses, income, rental records, and notes.</li>
+        <li>App settings associated with your account.</li>
+        <li>Cloud sync data stored in Firebase and Firestore.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Information that may be retained</h2>
+      <p>We may retain minimal records when required for security, fraud prevention, legal obligations, or transaction and accounting compliance. Any retained information will be limited to what is necessary for those purposes.</p>
+    </section>
+
+    <footer>
+      <a href="https://m7amad3bidat86-source.github.io/tharwaapp-privacy/privacy-policy.html">Return to the Tharwa Privacy Policy</a>
+    </footer>
+  </main>
+</body>
+</html>
